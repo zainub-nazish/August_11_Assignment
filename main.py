@@ -52,7 +52,7 @@ book_db = {
 }
 
 # 👥 Sample list of valid members
-members = {"Sobia", "Asharib", "Naeem", "Hira", "Ali"}
+members = {"Zainub", "Nazish", "Amna", "Asharib", "Zohaib"}
 
 # 🔧 Tool: Search for a book
 @function_tool
